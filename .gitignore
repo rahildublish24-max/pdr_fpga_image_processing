@@ -1,0 +1,34 @@
+# Vivado generated files and folders
+*.jou
+*.log
+*.str
+*.backup.*
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.xpr.zip
+vivado*.jou
+vivado*.log
+webtalk*
+NA/
+
+# Simulation outputs
+sim/sim_*
+sim/in.hex
+sim/out1.hex
+sim/out2.hex
+*.vcd
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+*.npy
+hw_out.npy
+
+# OS
+.DS_Store
+Thumbs.db
